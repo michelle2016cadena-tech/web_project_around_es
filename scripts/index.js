@@ -8,6 +8,6 @@ const initialCards = [
 {name: "Parque Nacional de la Vanoise", link:"https://practicum-content.s3.us-west-1.amazonaws.com/web-code/moved_vanoise.jpg"}
 ];
 
-initialCards.forEach(function(card){
+initialCards.forEach((card) =>{
  console.log(card.name)
 });
